@@ -6,17 +6,21 @@ Owner at **FarmKaro**. Technical Lead at **GradeNext**. Graphic Web Designer at 
 
 <p>
   <a href="https://getsteadycog.com"><img src="steadycog.webp" width="49%" alt="SteadyCog: we turn paperwork into software"></a>
-  <a href="https://codenext.gradenext.com"><img src="codenext.webp" width="49%" alt="CodeNext: Python running one line at a time"></a>
-  <a href="https://scratch.gradenext.com"><img src="scratch-academy.webp" width="49%" alt="Scratch Academy: the project library"></a>
   <a href="https://farmkaro.in"><img src="farmkaro.webp" width="49%" alt="FarmKaro: agriculture modernization"></a>
+  <a href="https://vox-gradenext.vercel.app"><img src="vox.webp" width="49%" alt="Vox by GradeNext, coming soon"></a>
+  <img src="pulse.webp" width="49%" alt="Pulse, the GradeNext team app">
+  <a href="https://codenext.gradenext.com"><img src="codenext.webp" width="49%" alt="CodeNext: visualize code and logic, step by step"></a>
+  <a href="https://scratch.gradenext.com"><img src="scratch-academy.webp" width="49%" alt="Scratch Academy by GradeNext: 100 sessions for ages 7 to 12"></a>
   <a href="https://noteos-todo.vercel.app"><img src="noteos.webp" width="49%" alt="NoteOS: five phone screens"></a>
   <a href="https://zerodrift-fsoc-pat.netlify.app"><img src="zerodrift.webp" width="49%" alt="ZeroDrift: a laser link holding on to a satellite, in simulation"></a>
 </p>
 
 - **[SteadyCog](https://getsteadycog.com)** turns a business's paperwork into software.
+- **[FarmKaro](https://farmkaro.in)** helps farmers find and lease farmland.
+- **[Vox](https://vox-gradenext.vercel.app)** by GradeNext is a live AI avatar that listens and answers. Coming soon.
+- **Pulse** by GradeNext is the app the team runs its day on.
 - **[CodeNext](https://codenext.gradenext.com)** by GradeNext shows real Python running, line by line.
 - **[Scratch Academy](https://scratch.gradenext.com)** by GradeNext teaches coding to ages 7 to 12.
-- **[FarmKaro](https://farmkaro.in)** helps farmers find and lease farmland.
 - **[NoteOS](https://noteos-todo.vercel.app)** is a to-do list you speak to, in Hindi or English.
 - **[ZeroDrift](https://zerodrift-fsoc-pat.netlify.app)** keeps a laser link locked on its target.
 
