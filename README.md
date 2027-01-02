@@ -18,7 +18,7 @@ Owner at **FarmKaro**. Technical Lead at **GradeNext**. Graphic Web Designer at 
 - **[SteadyCog](https://getsteadycog.com)** turns a business's paperwork into software.
 - **[FarmKaro](https://farmkaro.in)** helps farmers find and lease farmland. [Watch the film](https://x.com/Aryansingh7000/status/2138189926357446727).
 - **[Vox](https://vox-gradenext.vercel.app)** by GradeNext is a live AI avatar that listens and answers. Coming soon.
-- **Pulse** by GradeNext is the app the team runs its day on.
+- **Pulse** and **Impulse** by GradeNext run the team's day and its videos. [Watch the film](https://x.com/Aryansingh7000/status/2138681598061240578).
 - **[CodeNext](https://codenext.gradenext.com)** by GradeNext shows real Python running, line by line.
 - **[Scratch Academy](https://scratch.gradenext.com)** by GradeNext teaches coding to ages 7 to 12.
 - **[Smart Lab](https://pranshukesavmishra.github.io/GradeNextAILab/)** by GradeNext lets students run science experiments on screen.
